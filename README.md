@@ -8,7 +8,7 @@
 
 
 ### ✍🏻 블로그
-<a href="[https://tooyoung.tistory.com](https://codewhatyoulove.tistory.com/)">티스토리</a>
+<a href="https://codewhatyoulove.tistory.com">티스토리</a>
 
 <br>
 
